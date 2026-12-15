@@ -30,14 +30,24 @@
         color: rgb(255 255 255 / 0.55);
         animation: rise 1.4s 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
       }
+      a {
+        margin-top: clamp(1.5rem, 4vw, 3rem);
+        font-size: clamp(0.85rem, 1.6vw, 1rem); letter-spacing: 0.08em;
+        color: rgb(255 255 255 / 0.7); text-decoration: none;
+        border-bottom: 1px solid rgb(255 255 255 / 0.25); padding-bottom: 0.2em;
+        transition: color 0.2s, border-color 0.2s;
+        animation: rise 1.4s 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+      }
+      a:hover, a:focus-visible { color: #fff; border-color: #fff; outline: none; }
       @keyframes rise { from { opacity: 0; transform: translateY(0.4em); } }
-      @media (prefers-reduced-motion: reduce) { h1, p { animation: none; } }
+      @media (prefers-reduced-motion: reduce) { h1, p, a { animation: none; } }
     </style>
   </head>
   <body>
     <main>
       <h1>PROXIMA</h1>
       <p>coming soon</p>
+      <a href="mailto:info@byproxima.com">info@byproxima.com</a>
     </main>
   </body>
 </html>
